@@ -177,8 +177,14 @@
       "kind": "official_reference",
       "competition": "国家级大学生创新创业训练计划（大创）",
       "year": 2025,
-      "material_types": ["competition_proposal"],
-      "dimensions": ["objective", "solution", "schedule"],
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "objective",
+        "solution",
+        "schedule"
+      ],
       "source": {
         "title": "南华大学关于开展2025年度大学生创新创业训练计划项目申报、中期检查与结题工作的通知",
         "publisher": "南华大学创新创业教育与实践中心",
@@ -433,6 +439,223 @@
         "opinion_origin": "simulated",
         "revision_suggestion": "用指标、测试条件、实测值和是否达标四列呈现，并标注测量仪器。"
       }
+    },
+    {
+      "id": "cicsic-2026-rules",
+      "kind": "official_reference",
+      "competition": "中国国际大学生创新大赛",
+      "year": 2026,
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "objective",
+        "solution",
+        "schedule",
+        "risk"
+      ],
+      "source": {
+        "title": "中国国际大学生创新大赛评审规则（按赛道组别）",
+        "publisher": "全国大学生创业服务网",
+        "url": "https://cy.ncss.cn/",
+        "locator": "通知与评审规则栏目，按赛道与组别查阅当届文件",
+        "verified_on": "2026-11-29"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "创意组更看创新性与可行性，创业组更看商业性与成长性；十个赛道组别的评分表不同，不能套用同一权重。材料造假为普遍一票否决项，项目数据须有可核验来源。"
+    },
+    {
+      "id": "cicsic-2026-defense",
+      "kind": "official_reference",
+      "competition": "中国国际大学生创新大赛",
+      "year": 2026,
+      "material_types": [
+        "ppt_defense"
+      ],
+      "dimensions": [
+        "logic",
+        "density",
+        "pacing"
+      ],
+      "source": {
+        "title": "中国国际大学生创新大赛路演与答辩要求",
+        "publisher": "全国大学生创业服务网",
+        "url": "https://cy.ncss.cn/",
+        "locator": "当届通知中的路演时长与答辩规则",
+        "verified_on": "2026-11-29"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "路演时间通常严格受限，重点是问题—方案—验证—价值的主线；评委常追问数据来源与团队分工，PPT 上必须有可核对的证据页。"
+    },
+    {
+      "id": "challenge-cup-2026-rules",
+      "kind": "official_reference",
+      "competition": "挑战杯全国大学生课外学术科技作品竞赛",
+      "year": 2026,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "innovation",
+        "methodology",
+        "evidence"
+      ],
+      "source": {
+        "title": "挑战杯课外学术科技作品竞赛评审规则",
+        "publisher": "挑战杯官方网站",
+        "url": "https://www.tiaozhanbei.net/",
+        "locator": "竞赛章程与评审规则栏目",
+        "verified_on": "2026-11-29"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "自然科学类侧重原创性与技术先进性，哲学社科类侧重现实问题与调研方法；开源代码或已有成果需说明团队增量，包装成原创是高频扣分点。"
+    },
+    {
+      "id": "dachuang-2026-rules",
+      "kind": "official_reference",
+      "competition": "国家级大学生创新创业训练计划",
+      "year": 2026,
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "objective",
+        "schedule",
+        "budget",
+        "risk"
+      ],
+      "source": {
+        "title": "大学生创新创业训练计划立项要求",
+        "publisher": "国家级大学生创新创业训练计划平台",
+        "url": "https://gjcxcy.bjtu.edu.cn/",
+        "locator": "申报通知与立项评审说明",
+        "verified_on": "2026-11-29"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "立项评审通常看选题价值、方案可行性、团队能力与经费合理性；经费须有分项用途，进度须有可验收节点，缺失任一项都会被直接扣分。"
+    },
+    {
+      "id": "sanchuang-2026-rules",
+      "kind": "official_reference",
+      "competition": "全国大学生电子商务创新创意及创业挑战赛",
+      "year": 2026,
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "objective",
+        "solution",
+        "resources"
+      ],
+      "source": {
+        "title": "三创赛竞赛规则与评分说明",
+        "publisher": "全国大学生电子商务三创赛官网",
+        "url": "https://www.3chuang.net/",
+        "locator": "竞赛规则与评分标准栏目",
+        "verified_on": "2026-11-29"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "评分通常分为创新、创意、创业三个方向，强调商业模式闭环与落地可行性；只有概念没有验证路径的方案得分偏低。"
+    },
+    {
+      "id": "mcm-2026-rules",
+      "kind": "official_reference",
+      "competition": "全国大学生数学建模竞赛",
+      "year": 2026,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "methodology",
+        "evidence",
+        "writing_norms"
+      ],
+      "source": {
+        "title": "全国大学生数学建模竞赛论文格式规范",
+        "publisher": "全国大学生数学建模竞赛官网",
+        "url": "https://www.mcm.edu.cn/",
+        "locator": "竞赛章程与论文格式规范",
+        "verified_on": "2026-11-29"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "评审先看模型假设与求解过程是否自洽，再看结果检验与灵敏度分析；摘要必须独立成篇并给出关键结果，格式不合规会被形式审查退回。"
+    },
+    {
+      "id": "nuedc-2026-rules",
+      "kind": "official_reference",
+      "competition": "全国大学生电子设计竞赛",
+      "year": 2026,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "methodology",
+        "evidence"
+      ],
+      "source": {
+        "title": "全国大学生电子设计竞赛评审与测试要求",
+        "publisher": "全国大学生电子设计竞赛官网",
+        "url": "https://www.nuedc-training.com.cn/",
+        "locator": "竞赛通知与测评说明",
+        "verified_on": "2026-11-29"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "以实测指标为核心，方案描述必须能对应测试数据；缺少测试条件、仪器型号或误差分析会直接影响可信度。"
+    },
+    {
+      "id": "rm-2026-rules",
+      "kind": "official_reference",
+      "competition": "RoboMaster 机甲大师高校系列赛",
+      "year": 2026,
+      "material_types": [
+        "ppt_defense"
+      ],
+      "dimensions": [
+        "logic",
+        "density",
+        "readability"
+      ],
+      "source": {
+        "title": "RoboMaster 技术评审与答辩要求",
+        "publisher": "RoboMaster 官方网站",
+        "url": "https://www.robomaster.com/",
+        "locator": "赛事规则与技术评审说明",
+        "verified_on": "2026-11-29"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "技术答辩关注设计取舍与迭代过程，而不是功能罗列；需要有实测数据、失败迭代与改进记录，纯概念方案说服力弱。"
     }
   ]
 }

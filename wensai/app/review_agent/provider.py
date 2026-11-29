@@ -1,5 +1,6 @@
 """OpenAI-compatible DeepSeek client. The only outbound URL is the fixed API endpoint."""
 import json
+import os
 import sys
 from typing import Protocol
 
@@ -41,6 +42,9 @@ class SystemCredentialStore:
         raise ReviewError("credential_manager_unavailable", "此系统没有受支持的系统密钥管理器。")
 
     def read(self):
+        env_key = os.environ.get("WENSAI_DEEPSEEK_KEY", "").strip()
+        if env_key:
+            return validate_key(env_key)
         try:
             key = self._backend().get_password(SERVICE, ACCOUNT)
         except ReviewError:

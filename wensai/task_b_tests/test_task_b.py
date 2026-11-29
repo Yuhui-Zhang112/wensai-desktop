@@ -118,7 +118,7 @@ def test_profiles_are_valid_versioned_and_knowledge_has_provenance(tmp_path):
     catalog = validate_catalog()
     assert catalog["profiles"] == ["academic-paper-v1", "competition-proposal-v1", "ppt-defense-v1"]
     assert catalog["official_sources"] >= 6 and catalog["instructional_cases"] == 6
-    assert len({x["competition"] for x in load_knowledge() if x["kind"] == "official_reference"}) == 6
+    assert len({x["competition"] for x in load_knowledge() if x["kind"] == "official_reference"}) >= 6
     for name in ("profiles.lock.json", "academic-paper-v1.json"):
         (tmp_path / name).write_bytes((ROOT / "profiles" / name).read_bytes())
     target = tmp_path / "academic-paper-v1.json"
