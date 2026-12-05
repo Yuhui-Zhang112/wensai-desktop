@@ -19,6 +19,7 @@ from .common import ApiError, get_db
 from .db import new_id, now, session, transaction
 from . import materials, storage
 from .desktop_engine import append_event, change
+from .report import build_report_docx
 from .material_review import parse_document, validate_document, load_profile, check_document, MaterialError
 from .material_review.model import Document, Block, Source
 from .review_agent import TaskInput, Selection, TextSlice, Approval, ReviewError, SystemCredentialStore, preview_scope
@@ -428,7 +429,7 @@ async def watch(websocket: WebSocket, task_id: str, after: int = 0):
 class ExportInput(Contract):
     taskId: str | None = None
     revisionId: str | None = None
-    format: Literal['text','report']
+    format: Literal['text','report','report-docx']
 
 
 @router.post('/materials/{material_id}/exports')
@@ -438,7 +439,10 @@ def export(material_id: str, body: ExportInput, request: Request, conn=Depends(g
     if task and task['materialId'] != material_id:
         raise ApiError(409, 'TASK_MISMATCH', '任务不属于此材料。')
     stem = Path(material['name']).stem
-    if body.format == 'report':
+    if body.format == 'report-docx':
+        content = build_report_docx({'name': material['name']}, task)
+        name = f'{stem}-评审报告.docx'
+    elif body.format == 'report':
         content = json.dumps({'task': task, 'note': 'provider=mock 为离线固定样例，不是真实模型评审。原件未修改。'}, ensure_ascii=False, indent=2).encode('utf-8')
         name = f'{stem}-评审记录.json'
     else:

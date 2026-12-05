@@ -14,5 +14,5 @@ export interface ReviewService {
   cancelTask(id: string): Promise<void>;
   decide(taskId: string, issueId: string, decision: Decision, editedText?: string): Promise<Task>;
   subscribe(taskId: string, after: number, event: (e: TaskEvent) => void, state: (s: ConnectionState) => void): () => void;
-  exportFile(material: Material, task: Task | null, format: 'text' | 'report'): Promise<{ name: string; bytes: Uint8Array }>;
+  exportFile(material: Material, task: Task | null, format: 'text' | 'report' | 'report-docx'): Promise<{ name: string; bytes: Uint8Array }>;
 }

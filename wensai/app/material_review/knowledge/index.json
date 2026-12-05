@@ -656,6 +656,687 @@
         "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
       },
       "note": "技术答辩关注设计取舍与迭代过程，而不是功能罗列；需要有实测数据、失败迭代与改进记录，纯概念方案说服力弱。"
+    },
+    {
+      "id": "cicsic-2026-creative",
+      "kind": "official_reference",
+      "competition": "中国国际大学生创新大赛",
+      "year": 2026,
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "objective",
+        "solution",
+        "resources"
+      ],
+      "source": {
+        "title": "创新大赛创意组评审要点",
+        "publisher": "全国大学生创业服务网",
+        "url": "https://cy.ncss.cn/",
+        "locator": "当届评审规则·创意组",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "创意组重点看创新性与可行性，不要求已实现营收；常见失分是把想法写成产品说明书，缺少验证路径与用户证据。"
+    },
+    {
+      "id": "cicsic-2026-startup",
+      "kind": "official_reference",
+      "competition": "中国国际大学生创新大赛",
+      "year": 2026,
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "objective",
+        "solution",
+        "budget",
+        "risk"
+      ],
+      "source": {
+        "title": "创新大赛创业组评审要点",
+        "publisher": "全国大学生创业服务网",
+        "url": "https://cy.ncss.cn/",
+        "locator": "当届评审规则·创业组",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "创业组看商业闭环：收入模型、成本结构、增长路径、团队分工；财务预测与假设必须自洽，拍脑袋的增长曲线是高频扣分点。"
+    },
+    {
+      "id": "cicsic-2026-redtour",
+      "kind": "official_reference",
+      "competition": "中国国际大学生创新大赛",
+      "year": 2026,
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "objective",
+        "resources",
+        "risk"
+      ],
+      "source": {
+        "title": "创新大赛红旅赛道评审要点",
+        "publisher": "全国大学生创业服务网",
+        "url": "https://cy.ncss.cn/",
+        "locator": "当届评审规则·青年红色筑梦之旅",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "红旅赛道强调社会价值与可持续性：帮扶对象是否具体、成效是否可量化、退出后项目能否持续；只讲情怀没有数据会被质疑。"
+    },
+    {
+      "id": "cicsic-2026-vocational",
+      "kind": "official_reference",
+      "competition": "中国国际大学生创新大赛",
+      "year": 2026,
+      "material_types": [
+        "ppt_defense"
+      ],
+      "dimensions": [
+        "logic",
+        "density",
+        "pacing"
+      ],
+      "source": {
+        "title": "创新大赛职教赛道路演要点",
+        "publisher": "全国大学生创业服务网",
+        "url": "https://cy.ncss.cn/",
+        "locator": "当届评审规则·职教赛道",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "职教赛道路演更看重技能落地与产教融合；演示要能说清岗位场景与工艺改进，避免照搬本科创业模板。"
+    },
+    {
+      "id": "cicsic-2026-format",
+      "kind": "official_reference",
+      "competition": "中国国际大学生创新大赛",
+      "year": 2026,
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "schedule",
+        "budget"
+      ],
+      "source": {
+        "title": "创新大赛材料提交格式要求",
+        "publisher": "全国大学生创业服务网",
+        "url": "https://cy.ncss.cn/",
+        "locator": "当届通知·材料提交说明",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "商业计划书通常限定页数与文件格式，超页或缺失附件会被形式审查退回；预算须分项列示，进度须有可验收节点。"
+    },
+    {
+      "id": "challenge-cup-2026-natural",
+      "kind": "official_reference",
+      "competition": "挑战杯全国大学生课外学术科技作品竞赛",
+      "year": 2026,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "innovation",
+        "methodology"
+      ],
+      "source": {
+        "title": "挑战杯自然科学类作品评审要点",
+        "publisher": "挑战杯官方网站",
+        "url": "https://www.tiaozhanbei.net/",
+        "locator": "竞赛章程·自然科学类",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "自然科学类看原创贡献与技术先进性：与已有工作的差异要讲清楚，实验要有对照与重复；把开源成果包装成原创是硬伤。"
+    },
+    {
+      "id": "challenge-cup-2026-social",
+      "kind": "official_reference",
+      "competition": "挑战杯全国大学生课外学术科技作品竞赛",
+      "year": 2026,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "methodology",
+        "evidence"
+      ],
+      "source": {
+        "title": "挑战杯哲学社会科学类调研要求",
+        "publisher": "挑战杯官方网站",
+        "url": "https://www.tiaozhanbei.net/",
+        "locator": "竞赛章程·哲学社科类",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "社科类看问题真实性、调研方法与样本代表性：问卷需说明抽样方式与回收率，结论要能回到数据，不能只做文献综述。"
+    },
+    {
+      "id": "challenge-cup-2026-format",
+      "kind": "official_reference",
+      "competition": "挑战杯全国大学生课外学术科技作品竞赛",
+      "year": 2026,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "writing_norms",
+        "evidence"
+      ],
+      "source": {
+        "title": "挑战杯作品格式与附件要求",
+        "publisher": "挑战杯官方网站",
+        "url": "https://www.tiaozhanbei.net/",
+        "locator": "竞赛章程·作品提交",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "作品需附查新或鉴定材料、支撑材料清单；正文引用与参考文献格式不统一会被扣规范性分。"
+    },
+    {
+      "id": "challenge-cup-2026-defense",
+      "kind": "official_reference",
+      "competition": "挑战杯全国大学生课外学术科技作品竞赛",
+      "year": 2026,
+      "material_types": [
+        "ppt_defense"
+      ],
+      "dimensions": [
+        "logic",
+        "pacing"
+      ],
+      "source": {
+        "title": "挑战杯答辩要求",
+        "publisher": "挑战杯官方网站",
+        "url": "https://www.tiaozhanbei.net/",
+        "locator": "竞赛章程·答辩环节",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "答辩常限时 8–10 分钟，评委关注技术路线与验证；PPT 要有一页讲清创新点，避免把团队介绍放在前三页。"
+    },
+    {
+      "id": "dachuang-2026-application",
+      "kind": "official_reference",
+      "competition": "国家级大学生创新创业训练计划",
+      "year": 2026,
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "objective",
+        "schedule"
+      ],
+      "source": {
+        "title": "大创申报书结构与填写说明",
+        "publisher": "国家级大学生创新创业训练计划平台",
+        "url": "https://gjcxcy.bjtu.edu.cn/",
+        "locator": "申报通知·申报书模板",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "申报书固定章节：项目背景、研究内容、技术路线、进度安排、预期成果、经费预算；缺章节或前后不一致是常见退回原因。"
+    },
+    {
+      "id": "dachuang-2026-budget",
+      "kind": "official_reference",
+      "competition": "国家级大学生创新创业训练计划",
+      "year": 2026,
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "budget",
+        "resources"
+      ],
+      "source": {
+        "title": "大创经费预算编制口径",
+        "publisher": "国家级大学生创新创业训练计划平台",
+        "url": "https://gjcxcy.bjtu.edu.cn/",
+        "locator": "申报通知·经费说明",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "经费须按材料费、测试费、差旅费、出版费等分项，且与研究内容对应；只写总额或用途与内容无关会被质疑。"
+    },
+    {
+      "id": "dachuang-2026-midterm",
+      "kind": "official_reference",
+      "competition": "国家级大学生创新创业训练计划",
+      "year": 2026,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "evidence",
+        "writing_norms"
+      ],
+      "source": {
+        "title": "大创中期与结题报告要求",
+        "publisher": "国家级大学生创新创业训练计划平台",
+        "url": "https://gjcxcy.bjtu.edu.cn/",
+        "locator": "管理办法·中期检查",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "中期报告要对照任务书说明进度与偏差；结题要有成果佐证（论文、专利、实物、软件），只有文字总结说服力不足。"
+    },
+    {
+      "id": "sanchuang-2026-format",
+      "kind": "official_reference",
+      "competition": "全国大学生电子商务创新创意及创业挑战赛",
+      "year": 2026,
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "solution",
+        "resources"
+      ],
+      "source": {
+        "title": "三创赛作品提交规范",
+        "publisher": "全国大学生电子商务三创赛官网",
+        "url": "https://www.3chuang.net/",
+        "locator": "竞赛规则·作品提交",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "需提交项目报告书与佐证材料；报告书要有明确的商业模式画布与运营数据，纯概念方案得分偏低。"
+    },
+    {
+      "id": "sanchuang-2026-defense",
+      "kind": "official_reference",
+      "competition": "全国大学生电子商务创新创意及创业挑战赛",
+      "year": 2026,
+      "material_types": [
+        "ppt_defense"
+      ],
+      "dimensions": [
+        "logic",
+        "readability"
+      ],
+      "source": {
+        "title": "三创赛路演评分说明",
+        "publisher": "全国大学生电子商务三创赛官网",
+        "url": "https://www.3chuang.net/",
+        "locator": "竞赛规则·路演环节",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "路演看项目完整性与团队表达；评委常追问获客成本与复购率，PPT 上应有对应数据页。"
+    },
+    {
+      "id": "mcm-2026-abstract",
+      "kind": "official_reference",
+      "competition": "全国大学生数学建模竞赛",
+      "year": 2026,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "writing_norms",
+        "evidence"
+      ],
+      "source": {
+        "title": "数模论文摘要与格式规范",
+        "publisher": "全国大学生数学建模竞赛官网",
+        "url": "https://www.mcm.edu.cn/",
+        "locator": "竞赛章程·论文格式",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "摘要必须独立成篇，包含模型、方法、主要结果与结论；摘要写得空泛是初审低分的主要原因。"
+    },
+    {
+      "id": "mcm-2026-modeling",
+      "kind": "official_reference",
+      "competition": "全国大学生数学建模竞赛",
+      "year": 2026,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "methodology",
+        "evidence"
+      ],
+      "source": {
+        "title": "数模论文建模与检验要求",
+        "publisher": "全国大学生数学建模竞赛官网",
+        "url": "https://www.mcm.edu.cn/",
+        "locator": "竞赛章程·评阅要点",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "评阅先看假设合理性，再看模型求解与结果检验；缺少灵敏度分析或误差讨论会被认为结论不可靠。"
+    },
+    {
+      "id": "nuedc-2026-report",
+      "kind": "official_reference",
+      "competition": "全国大学生电子设计竞赛",
+      "year": 2026,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "methodology",
+        "evidence"
+      ],
+      "source": {
+        "title": "电赛设计报告要求",
+        "publisher": "全国大学生电子设计竞赛官网",
+        "url": "https://www.nuedc-training.com.cn/",
+        "locator": "竞赛通知·报告规范",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "报告需含方案论证、电路设计、测试方法与实测数据；测试条件、仪器型号与误差分析缺失会直接影响可信度。"
+    },
+    {
+      "id": "nuedc-2026-test",
+      "kind": "official_reference",
+      "competition": "全国大学生电子设计竞赛",
+      "year": 2026,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "evidence"
+      ],
+      "source": {
+        "title": "电赛测试与评分说明",
+        "publisher": "全国大学生电子设计竞赛官网",
+        "url": "https://www.nuedc-training.com.cn/",
+        "locator": "竞赛通知·测评环节",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "以现场实测指标为准；报告中的指标必须与实测一致，夸大指标会在测评环节被直接推翻。"
+    },
+    {
+      "id": "rm-2026-tech",
+      "kind": "official_reference",
+      "competition": "RoboMaster 机甲大师高校系列赛",
+      "year": 2026,
+      "material_types": [
+        "ppt_defense"
+      ],
+      "dimensions": [
+        "logic",
+        "density"
+      ],
+      "source": {
+        "title": "RoboMaster 技术答辩要点",
+        "publisher": "RoboMaster 官方网站",
+        "url": "https://www.robomaster.com/",
+        "locator": "赛事规则·技术评审",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "技术答辩关注设计取舍与迭代过程：为什么这样选型、失败过什么、如何改进；只罗列功能会被追问。"
+    },
+    {
+      "id": "rm-2026-format",
+      "kind": "official_reference",
+      "competition": "RoboMaster 机甲大师高校系列赛",
+      "year": 2026,
+      "material_types": [
+        "ppt_defense"
+      ],
+      "dimensions": [
+        "hierarchy",
+        "readability"
+      ],
+      "source": {
+        "title": "RoboMaster 技术报告与展示规范",
+        "publisher": "RoboMaster 官方网站",
+        "url": "https://www.robomaster.com/",
+        "locator": "赛事规则·技术报告",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "技术报告需图表清晰、参数可核对；PPT 常需现场投影，字号过小或截图模糊会影响评审。"
+    },
+    {
+      "id": "gb-t-7714",
+      "kind": "official_reference",
+      "competition": "学术论文通用规范",
+      "year": 2015,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "writing_norms"
+      ],
+      "source": {
+        "title": "GB/T 7714 信息与文献 参考文献著录规则",
+        "publisher": "国家标准全文公开系统",
+        "url": "https://openstd.samr.gov.cn/",
+        "locator": "标准全文·参考文献著录",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "参考文献需统一著录格式，正文引用与文后条目一一对应；期刊、会议、学位论文、网络资源的著录项不同。"
+    },
+    {
+      "id": "thesis-format-common",
+      "kind": "official_reference",
+      "competition": "学术论文通用规范",
+      "year": 2024,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "writing_norms"
+      ],
+      "source": {
+        "title": "学位论文通用排版规范",
+        "publisher": "国家标准全文公开系统",
+        "url": "https://openstd.samr.gov.cn/",
+        "locator": "相关标准与高校模板",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "常见要求：正文宋体小四、行距 1.5、一级标题黑体三号、页边距上下 2.54cm；图表必须有编号与题注，且题注位置统一。"
+    },
+    {
+      "id": "figure-table-rules",
+      "kind": "official_reference",
+      "competition": "学术论文通用规范",
+      "year": 2024,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "writing_norms",
+        "evidence"
+      ],
+      "source": {
+        "title": "图表与公式编排通用要求",
+        "publisher": "国家标准全文公开系统",
+        "url": "https://openstd.samr.gov.cn/",
+        "locator": "相关标准与高校模板",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "图题在图下、表题在表上；图表须在正文中被引用（如图 3 所示），公式需连续编号；只放图不解释是常见问题。"
+    },
+    {
+      "id": "ppt-common-rubric",
+      "kind": "official_reference",
+      "competition": "答辩通用规范",
+      "year": 2024,
+      "material_types": [
+        "ppt_defense"
+      ],
+      "dimensions": [
+        "density",
+        "hierarchy",
+        "readability"
+      ],
+      "source": {
+        "title": "答辩 PPT 通用评审要点",
+        "publisher": "公开教学资料",
+        "url": "https://www.mcm.edu.cn/",
+        "locator": "公开答辩规范汇总",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "每页一个核心观点，标题写成结论句；正文不少于 14pt，配色不超过三种；避免纯文字页与过度动画。"
+    },
+    {
+      "id": "proposal-common-rubric",
+      "kind": "official_reference",
+      "competition": "创新创业竞赛通用规范",
+      "year": 2024,
+      "material_types": [
+        "competition_proposal"
+      ],
+      "dimensions": [
+        "objective",
+        "solution",
+        "risk"
+      ],
+      "source": {
+        "title": "商业计划书通用评审框架",
+        "publisher": "公开教学资料",
+        "url": "https://cy.ncss.cn/",
+        "locator": "公开评审框架汇总",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "通用框架：痛点是否真实、方案是否对应痛点、验证是否充分、团队是否匹配、财务是否自洽；缺任一项都会失分。"
+    },
+    {
+      "id": "paper-common-rubric",
+      "kind": "official_reference",
+      "competition": "学术论文通用规范",
+      "year": 2024,
+      "material_types": [
+        "academic_paper"
+      ],
+      "dimensions": [
+        "innovation",
+        "methodology",
+        "evidence"
+      ],
+      "source": {
+        "title": "学术论文通用评阅框架",
+        "publisher": "公开教学资料",
+        "url": "https://www.mcm.edu.cn/",
+        "locator": "公开评阅框架汇总",
+        "verified_on": "2026-11-30"
+      },
+      "authorization": {
+        "status": "public_link_only",
+        "contains_personal_data": false,
+        "scope": "仅记录公开出处与自行概述，不复制原文附件或参赛作品。"
+      },
+      "note": "通用评阅：问题是否有价值、方法是否适配、数据是否支撑结论、结论边界是否清楚；四者缺一即降档。"
     }
   ]
 }

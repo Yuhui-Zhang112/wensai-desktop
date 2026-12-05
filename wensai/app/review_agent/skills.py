@@ -2,6 +2,8 @@
 from collections import Counter
 from dataclasses import dataclass
 import re
+import sqlite3
+import threading
 
 from .models import ChunkReview, ReviewError
 
@@ -58,36 +60,86 @@ def describe_skill(skill, profile):
             "merged_review_schema": profile["output_schema"]}
 
 
-def _terms(value):
-    value = value.casefold()
-    words = re.findall(r"[a-z0-9]{2,}", value)
-    for token in re.findall(r"[\u3400-\u9fff]+", value):
-        words.extend(token[i:i+2] for i in range(len(token) - 1))
-    return Counter(words)
+_INDEX: dict = {"key": None, "conn": None}
+_INDEX_LOCK = threading.Lock()
+
+
+def _body(item) -> str:
+    """索引文本：只包含公开元数据与概述，不含用户材料。"""
+    if item["kind"] == "official_reference":
+        parts = [item["competition"], item["source"]["title"], item.get("note", "")]
+    else:
+        case = item["case"]
+        parts = [item["competition"], case.get("assessment_standard", ""),
+                 case.get("revision_suggestion", ""), item.get("note", "")]
+    return " ".join(part for part in parts if part)
+
+
+def _index(items):
+    """按条目集合构建内存 FTS5 索引（trigram，适配中文）。"""
+    key = tuple(sorted(item["id"] for item in items))
+    with _INDEX_LOCK:
+        if _INDEX["key"] == key:
+            return _INDEX["conn"]
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE VIRTUAL TABLE kb USING fts5(id UNINDEXED, body, tokenize='trigram')")
+        for item in items:
+            conn.execute("INSERT INTO kb(id, body) VALUES (?, ?)", (item["id"], _body(item)))
+        _INDEX.update(key=key, conn=conn)
+        return conn
+
+
+def _query_grams(text, size=3, limit=24):
+    flat = re.sub(r"\s+", "", text.casefold())
+    counts = Counter(flat[i:i + size] for i in range(max(0, len(flat) - size + 1)))
+    return [gram for gram, _ in counts.most_common(limit) if gram.strip()]
 
 
 def retrieve(items, profile, approved_text, *, max_items=3):
-    """Rank only from approved text and dimension definitions; never transmit private expert cases."""
-    query = _terms(approved_text)
+    """先按材料类型与维度过滤，再用 FTS5(bm25) 排序；无命中时退回维度权重。"""
     priorities = {d["id"]: d["weight"] for d in profile["dimensions"]}
-    result = []
+    candidates = []
     for item in items:
-        if profile["material_type"] not in item["material_types"] or item["kind"] not in {"official_reference", "instructional_case"}:
+        if profile["material_type"] not in item["material_types"]:
+            continue
+        if item["kind"] not in {"official_reference", "instructional_case"}:
             continue
         matching = sorted(set(item["dimensions"]) & priorities.keys())
         if not matching:
             continue
+        candidates.append((item, matching))
+    if not candidates:
+        return []
+
+    ranks: dict[str, float] = {}
+    grams = _query_grams(approved_text)
+    if grams:
+        try:
+            conn = _index([item for item, _ in candidates])
+            query = " OR ".join('"' + gram.replace('"', "") + '"' for gram in grams)
+            rows = conn.execute(
+                "SELECT id, bm25(kb) AS score FROM kb WHERE kb MATCH ? ORDER BY score LIMIT 100", (query,)
+            ).fetchall()
+            ranks = {row[0]: row[1] for row in rows}
+        except sqlite3.Error:
+            ranks = {}
+
+    def sort_key(pair):
+        item, matching = pair
+        bm25 = ranks.get(item["id"])
+        # bm25 越小越相关；无命中排在命中之后，再按维度权重降序
+        return (0 if bm25 is not None else 1, bm25 if bm25 is not None else 0.0,
+                -sum(priorities[m] for m in matching), item["id"])
+
+    result = []
+    for item, matching in sorted(candidates, key=sort_key)[:max_items]:
         if item["kind"] == "official_reference":
-            note = item["note"]
-            title = item["source"]["title"]
+            note = item.get("note", "")
         else:
-            note = item["case"]["assessment_standard"] + " 教学改法：" + item["case"]["revision_suggestion"]
-            title = "自编教学案例（模拟评阅）"
-        terms = _terms(title + " " + item["competition"] + " " + note)
-        relevance = sum(min(3, freq) * min(2, terms.get(term, 0)) for term, freq in query.items())
-        if relevance == 0:
-            continue
-        score = 5 * relevance + sum(priorities[k] for k in matching) / 100
-        result.append((score, item["id"], {"id": item["id"], "competition": item["competition"], "year": item["year"],
-                                           "kind": item["kind"], "dimensions": matching, "note": note[:400]}))
-    return [item for _, _, item in sorted(result, key=lambda row: (-row[0], row[1]))[:max_items]]
+            note = item["case"].get("assessment_standard", "") + " 教学改法：" + item["case"].get("revision_suggestion", "")
+        result.append({"id": item["id"], "competition": item["competition"], "year": item["year"],
+                       "kind": item["kind"], "dimensions": matching, "note": note[:400]})
+    return result
+
+
+

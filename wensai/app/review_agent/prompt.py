@@ -93,9 +93,22 @@ def plan_chunks(scope, profile, skill, library, config):
                 continue
             entries.append({"kind": item.kind, "preview": text[:60], **location_labels(item.source)})
         pages = [item.source.page for item in scope.text if getattr(item.source, "page", None)]
+        per_slide: dict[int, int] = {}
+        for item in scope.text:
+            slide = getattr(item.source, "slide", None)
+            if slide:
+                per_slide[slide] = per_slide.get(slide, 0) + len(item.text.strip())
+        metrics = None
+        if per_slide:
+            counts = sorted(per_slide.values())
+            metrics = {"slide_count": len(per_slide),
+                       "avg_chars": round(sum(counts) / len(counts)),
+                       "max_chars": counts[-1],
+                       "overfull_slides": sorted(s for s, n in per_slide.items() if n > 200)[:10],
+                       "sparse_slides": sorted(s for s, n in per_slide.items() if n < 20)[:10]}
         return {"total_chars": total, "block_count": len(scope.text),
                 "page_from": min(pages) if pages else None, "page_to": max(pages) if pages else None,
-                "outline": entries}
+                "slide_metrics": metrics, "outline": entries}
 
     def make(n, fragments, image=None):
         references = retrieve(library, profile, "\n".join(f.text for f in fragments))

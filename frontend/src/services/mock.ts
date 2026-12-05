@@ -84,7 +84,7 @@ export class MockService implements ReviewService {
     }, 900);
     return () => clearInterval(timer);
   }
-  async exportFile(material: Material, task: Task | null, format: 'text' | 'report') {
+  async exportFile(material: Material, task: Task | null, format: 'text' | 'report' | 'report-docx') {
     this.check();
     if (format === 'text' && material.kind === 'pdf') throw new Error('PDF 不提供直接修改，请导出评审记录。');
     if (format === 'text' && !['txt', 'md'].includes(material.kind)) throw new Error('DOCX/PPTX 保格式导出需 A/B 服务，演示版只支持导出评审记录。');

@@ -89,7 +89,7 @@ export class HttpService implements ReviewService {
     };
     connect(); return () => { closed = true; if (timer) clearTimeout(timer); socket?.close(); };
   }
-  async exportFile(material: Material, task: Task | null, format: 'text' | 'report') {
+  async exportFile(material: Material, task: Task | null, format: 'text' | 'report' | 'report-docx') {
     const result = await this.request<{ name: string; contentBase64: string }>(`/materials/${encodeURIComponent(material.id)}/exports`, { method: 'POST', body: JSON.stringify({ taskId: task?.id, format, revisionId: material.versionId }) });
     if (!result.name || /[\\/]/.test(result.name)) throw new Error('导出文件名无效。');
     return { name: result.name, bytes: Uint8Array.from(atob(result.contentBase64), c => c.charCodeAt(0)) };

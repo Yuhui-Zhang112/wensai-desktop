@@ -51,7 +51,7 @@ export default function App() {
   const [privacy, setPrivacy] = useState(false);
   const [simulateFailure, setSimulateFailure] = useState(false);
   const [simulateDisconnect, setSimulateDisconnect] = useState(false);
-  const [format, setFormat] = useState<'report' | 'text'>('report');
+  const [format, setFormat] = useState<'report' | 'text' | 'report-docx'>('report');
   const fileInput = useRef<HTMLInputElement>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const project = projects.find(p => p.id === projectId);
@@ -141,7 +141,7 @@ export default function App() {
       setMaterials(list => list.map(m => m.id === updated.id ? updated : m)); setNotice('已保存新版本，原始文件和旧版本保留。新版本需要重新评审。'); setTab('versions');
     } else if (modal.type === 'export' && material) {
       const stem = material.name.replace(/\.[^.]+$/, '');
-      const name = format === 'report' ? `${stem}-评审记录.json` : `${stem}-修改稿.${material.kind}`;
+      const name = format === 'report-docx' ? `${stem}-评审报告.docx` : format === 'report' ? `${stem}-评审记录.json` : `${stem}-修改稿.${material.kind}`;
       // Show a native path chooser before requesting or writing any output.
       const target = await chooseSaveTarget(name, material.name); if (!target) return;
       const result = await service.exportFile(material, task, format); await writeTarget(target, result.bytes);
@@ -195,7 +195,7 @@ export default function App() {
       {modal.type === 'review' && <><p className="subtle">材料：{material?.name}</p>{config.mode === 'real' && <><p className="agent-goal-preview">本轮任务：{agentGoal}</p><p className="small subtle">修改任务请先关闭确认窗口，在智能体面板编辑目标后重新预览。</p></>}<label className="field">评审类型<select value={profile} onChange={e => setProfile(e.target.value as Profile)}>{Object.entries(profiles).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select></label><p className="small subtle">{config.mode === 'mock' ? '仅播放固定演示任务，不会调用模型。真实材料评审需接入 A/B/C。' : '请在下方选择离线或真实模型，核对完整选段后确认。默认不选择图片。'}</p>{config.mode === 'real' && material ? <ScopeApproval materialId={material.id} profile={profile} goal={agentGoal} parentTaskId={parentTaskId} onReady={setPrivacy}/> : <label className="check-row"><input type="checkbox" checked={privacy} onChange={e => setPrivacy(e.target.checked)}/>我已了解数据使用范围并同意开始本次评审</label>}</>}
       {modal.type === 'edit' && <><label className="field">原文<textarea readOnly rows={3} value={modal.issue.original}/></label><label className="field">修改后内容<textarea autoFocus required rows={6} value={modal.text} onChange={e => setModal({ ...modal, text: e.target.value })}/></label><p className="small subtle">保存为用户拟定正文草稿，原始文件不覆盖。文本需在材料编辑器保存新版本；Office 请修改副本后上传。</p></>}
       {modal.type === 'text' && <><label className="field">文本内容<textarea autoFocus rows={14} value={modal.text} onChange={e => setModal({ ...modal, text: e.target.value })}/></label><p className="small subtle">以空行分隔内容块。保留原始版本和每次编辑副本，旧评审不会自动应用到新版本。</p></>}
-      {modal.type === 'export' && <><p>导出不会覆盖原始文件。下一步将打开系统保存窗口，请确认具体输出路径。</p><label className="field">导出内容<select value={format} onChange={e => setFormat(e.target.value as 'report' | 'text')}><option value="report">评审记录 JSON（含证据、建议与处理状态）</option><option value="text" disabled={material?.kind === 'pdf' || (!['txt', 'md'].includes(material?.kind || ''))}>修改稿 {material?.kind.toUpperCase()}{!['txt', 'md'].includes(material?.kind || '') ? ' · 保格式导出待 A/B' : ''}</option></select></label><p className="small subtle">{format === 'text' ? '导出已保存的文本版本；修改意见不会自动替换正文，须先编辑并保存新版本。' : '记录保留 provider、完整 C 报告与处理状态；Mock 不代表真实模型评审。'} 复杂 Office 自动修改和 PDF 原页渲染尚未支持。</p></>}
+      {modal.type === 'export' && <><p>导出不会覆盖原始文件。下一步将打开系统保存窗口，请确认具体输出路径。</p><label className="field">导出内容<select value={format} onChange={e => setFormat(e.target.value as 'report' | 'text' | 'report-docx')}><option value="report-docx">评审报告 Word（可直接交给老师）</option><option value="report">评审记录 JSON（含证据、建议与处理状态）</option><option value="text" disabled={material?.kind === 'pdf' || (!['txt', 'md'].includes(material?.kind || ''))}>修改稿 {material?.kind.toUpperCase()}{!['txt', 'md'].includes(material?.kind || '') ? ' · 保格式导出待 A/B' : ''}</option></select></label><p className="small subtle">{format === 'text' ? '导出已保存的文本版本；修改意见不会自动替换正文，须先编辑并保存新版本。' : format === 'report-docx' ? '生成含总分、维度评分与问题清单的 Word 报告，可直接提交或打印。' : '记录保留 provider、完整 C 报告与处理状态；Mock 不代表真实模型评审。'} 复杂 Office 自动修改和 PDF 原页渲染尚未支持。</p></>}
     </div><div className="modal-footer"><button type="button" className="button" disabled={busy} onClick={() => setModal(null)}>取消</button><button type="submit" className={`button ${modal.type.startsWith('delete') ? 'destructive' : 'primary'}`} disabled={busy || (modal.type === 'review' && !privacy)}>{busy && <LoaderCircle size={15} className="spin"/>}{modal.type === 'export' ? '选择输出路径' : modal.type.startsWith('delete') ? '确认删除' : modal.type === 'review' ? '开始评审' : '保存'}</button></div></form></dialog>}
   </div>;
 }
